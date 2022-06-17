@@ -164,8 +164,6 @@ Die Minimal-Anforderungen an die Proxmox-Hardware sind:
 
 ### **Manjaro GNU/Linux**
 
-#### Was ist Manjaro?
-
 Manjaro ist eine benutzerfreundliche Linux-Distribution, die auf dem
 unabhängig entwickelten Arch-Betriebssystem basiert. In der
 Linux-Gemeinschaft ist Arch selbst dafür bekannt, dass es eine
