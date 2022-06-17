@@ -47,9 +47,9 @@ Der Passwort-Manager soll in einer virtuellen Maschine auf der
 Virtualisierungsplattform Proxmox VE installiert werden.
 
 Die Anforderungen an das System sind:
-- Open Source Software\
-- LDAP-Anbindung\
-- Kostenlos\
+- Open Source Software
+- LDAP-Anbindung
+- Kostenlos
 - Self-hosted
 
 # Projektaufbauorganisation
