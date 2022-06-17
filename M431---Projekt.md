@@ -246,11 +246,9 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 
 ## Projektumfeld: Netzplan der Rafisa
 | **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
+| **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
 | --- | --- | --- | --- |
-| **Gerät** |
- |
- |
- |
+| **Gerät** | --- | --- | --- |
 | proxmox.1.tisch.org | 172.16.56.21 | Proxmox VE | Virtualisierung |
 | pw-mgr.password.rafisa.intern | 172.16.56.verfügbar | Server-OS TBD | Passwort-Manager |
 | PC-ZH-Manjaro | 192.168.77.DHCP | Manjaro Rolling | Arbeits-PC |
