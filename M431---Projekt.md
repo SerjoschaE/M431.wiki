@@ -156,15 +156,11 @@ Proxmox-Nodes von einem Webinterface aus verwaltet werden.
 
 Die Minimal-Anforderungen an die Proxmox-Hardware sind:
 
--   
--   
--   
--   
--   
-
-CPU: 64bit (Intel EMT64 oder AMD64)Intel VT/AMD-V-fähige CPU/Mainboard
-(für KVM Full Virtualization Unterstützung)Mindestens 1 GB
-RAMFestplatteEine Netzwerkkarte
+- CPU: 64bit (Intel EMT64 oder AMD64)Intel VT/AMD-V-fähige CPU/Mainboard
+(für KVM Full Virtualization Unterstützung)
+- Mindestens 1 GB RAM
+- Festplatte
+- Eine Netzwerkkarte
 
 ### **Manjaro GNU/Linux**
 
