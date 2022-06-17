@@ -14,7 +14,7 @@ Teil 1 -- Umfeld und Ablauf
 
 ## Personen und Adressen
 
-Schüler: Serjoscha Evci
+Schüler: Serjoscha Evci\
 Betrieb (=Durchführungsort): Rafisa Informatik GmbH
 Adresse: Bernstrasse 88, PLZ 8953
 Telefon: 078 745 02 22
