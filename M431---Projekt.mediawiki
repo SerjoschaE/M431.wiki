@@ -14,24 +14,17 @@ Teil 1 -- Umfeld und Ablauf
 
 ## Personen und Adressen
 
-+-----------------------------------+-----------------------------------+
-| **Kandidat\                       |                                   |
-| **Serjoscha Evci                  |                                   |
-|                                   |                                   |
-| **Betrieb (=Durchführungsort)\    |                                   |
-| **Rafisa Informatik GmbH\         |                                   |
-| Bernstrasse 88, PLZ 8953\         |                                   |
-| T 078 745 02 22\                  |                                   |
-| M <s.evci@rafisa.ch>              |                                   |
-+===================================+===================================+
-| **Experte\                        | **Berufsbildner/Lehrfirma**\      |
-| **Marcello Calisto\               | Egil Rüefli\                      |
-| Technische Berufsschule Zürich    | Rafisa Informatik GmbH\           |
-| TBZ\                              | Bernstrasse 88, PLZ 8953\         |
-| Ausstellungsstrasse 70, PLZ 8005\ | T 078 767 84 04\                  |
-| G 044 446 96 00\                  | M e.rueefli@rafisa.ch             |
-| M marcello.calisto@tbz.ch         |                                   |
-+-----------------------------------+-----------------------------------+
+Schüler: Serjoscha Evci
+Betrieb (=Durchführungsort): Rafisa Informatik GmbH
+Adresse: Bernstrasse 88, PLZ 8953
+Telefon: 078 745 02 22
+Mail: s.evci@rafisa.ch
+
+Lehrperson: Marcello Calisto
+Betrieb: Technische Berufsschule Zürich TBZ
+Adresse: Ausstellungsstrasse 70, PLZ 8005
+Telefon: 044 446 96 00
+Mail: marcello.calisto@tbz.ch
 
 ## Aufgabestellung
 
