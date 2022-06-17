@@ -132,13 +132,6 @@ Ergebnisses erleichtert dem mit dem Projekt befassten Leser des Berichts
 (Fachvorgesetzte, Experten) den Einstieg für das Verständnis der
 geleisteten Arbeit. Die Kurzfassung enthält nur Text und keine Grafik.
 
-1.  
-2.  
-3.  
-4.  
-
-# Die Kurzfassung richtet sich an die fachlich kompetenten Leser.Die Kurzfassung enthält die Punkte: Kurze Ausgangssituation - Umsetzung - Ergebnis.Die Kurzfassung enthält zu jedem dieser gennanten Punkte die wesentlichen Aspekte.Die Kurzfassung ins nicht länger als 1 A4-Seite Text (ein allfällig von der PK verlangtes Websummary is erstellt und hochgeladen)Informieren
-
 ## Erfassung der zur Verfügung stehenden Hardware
 
 +-------+-------+-------+-------+-------+--------+--------+--------+
