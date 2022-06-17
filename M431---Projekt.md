@@ -82,6 +82,8 @@ Schülers.
 
 ## Projektorganigramm
 
+![Organigramm](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Projektorganigramm-M431.jpg)
+
 # Vorgehen
 
 ## Projektmethode IPERKA
