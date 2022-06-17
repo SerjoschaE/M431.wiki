@@ -90,21 +90,27 @@ Schülers.
 
 ## Projektmethode IPERKA
 
-Dieses Projekt wird nach IPERKA realisiert. IPERKA ist eine
-Projektmethode, die in 6 Phasen gegliedert ist. Jeder der Buchstaben
-repräsentiert eine Phase. Beim ersten Schritt "I-Informieren" geht es
-darum, den Auftrag zu verstehen und sich ein Bild des angestrebten Ziels
-zu machen. Bei "P-Planen" werden je nach Auftrag die möglichen
-Lösungsvarianten und das Vorgehen ausgearbeitet. Nach der Planung, bei
-"E-Entscheiden", muss eine Lösungsvariante ausgewählt werden. Das
-"R-Realisieren" oder Ausführen nimmt oft den zeitlichen Hauptteil eines
-Auftrags in Anspruch. Dabei führt Man die einzelnen Arbeitsschritte wie
-geplant aus. Jede ausgeführte Arbeit ist zu "K-" kontrollieren, bevor
-sie aus den Händen gegeben wird. Kontrollieren heisst z. B., nochmals
-den Ausführungsbeschrieb durchlesen, nachrechnen, mit Vorgaben
-vergleichen. Bei dem letzten Schritt, "A-Auswerten" lässt man nun die
-ganze Bearbeitung des Auftrags, vom Informieren bis zum Kontrollieren,
-nochmals in Gedanken ablaufen und beurteilt einzelne Schritte.
+ Ich habe mich für die Projektmethode IPERKA entschieden, da es für meine IPA am besten anwendbar und am einfachsten überprüfbar ist. (1)
+
+
+IPERKA ist eine Projektmethode und steht für:
+
+Informieren: Sich über etwas eine Übersicht verschaffen. Informationen aus dem Internet suchen. Quellenangaben nicht vergessen. Bilder sollten ebenfalls mit einer Quelle verzeichnet sein. Informationen gut veranschaulichen und wenn nötig gleich erklären. Tatsachen und Umstände definieren und sich Gedanken über eine Umsetzung machen.
+
+
+Planen: Mit den recherchierten Informationen ein notwendiges Konzept für ein Thema (Dienst, Teilauftrag) planen. Die Planung sollte immer einen günstigen Fall bevorzugen und falls möglich mehrere Alternativen zu einer bereits geplanten bzw. gegebenen Umsetzung bieten.
+
+
+Entscheiden: Aufgrund der Planung und deren Möglichkeiten wird hier entschieden, wie die Umsetzung erfolgen sollte. Die Umsetzung sollte einen günstigen Fall bevorzugen.
+
+
+Realisieren: In diesem Schritt werden getroffene Entscheidungen umgesetzt. Bei der Realisierung sollten getroffene Entscheidungen bzw. mögliche Vorgehensweisen (Planung) beachtet werden und Umgesetztes sollte dokumentiert werden in einer gut verständlichen, korrekten Fachsprache.
+
+
+Kontrollieren: Die umgesetzte Arbeit wird kontrolliert. Mögliche Konfigurationen bzw. Einstellungen, welche nicht dem günstigsten Fall entsprechen, sollten diesem angepasst werden. (Testing)
+
+
+Auswerten: Hier wird schliesslich dokumentiert, was alles kontrolliert und angepasst wurde. Es wird sozusagen praktisch untermauert, dass (möglichst) alle Konfigurationen dem Idealfall entsprechen und entsprechend dokumentiert sind. Bei der Auswertung werden das Projekt bzw. der Projektverlauf als Ganzes beurteilt. Hier sind auch Verbesserungsvorschläge zu nennen. 
 
 ## Sicherung der Resultate
 
