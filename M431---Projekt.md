@@ -94,56 +94,6 @@ Die Dokumentation wird in OneDrive abgelegt und automatisch in die Cloud synchro
 Zeitplan (Planung und Realität, max. 2 Seiten, 2- oder 4-Std-Raster, Teilschritte gemäss Aufgabestelleung, wird im Teil «Entscheiden» noch zu Arbeitspaketen verfeinert).
  Hier kann man den zur Verfügung gestellten Excel-Zeitplan am Schluss als OLE-Objekt einfügen.
 
-# 5Arbeitsprotokoll (B2) (A2)
-
-Arbeitsprotokoll (Journal) (3 bis max. 10 Seiten) Tägliche (mit Datum) Notizen zu den ausgeführten Arbeiten. Erreichte Ziele. Aufgetretene Probleme. FArbeit\_2018.pdf 7 / 11 Erfolgreiche oder erfolglose Tests. Beanspruchte Hilfestellung (Wer, was). Nacht- und Wochenendarbeit, Vergleich mit Zeitplan, ... Keine Minuten-Abrechnung!
- UNBEDINGT MIT ZEITPLAN VERGLEICHEN -\&gt; ÜBEREINSTIMMUNG!!!!
-
-| **TAG 1** |
-| --- |
-| **Datum** | Do, 01.01.1970 |
-| --- | --- |
-| **Arbeitszeit** | 09:00-17:00 |
-| **Ausgeführte Aufgaben** |
-- Server installiert
-- Apache aufgesetzt
-- Shop migriert
- |
-| **Aufgetretene Probleme** |
-- Apache startet nicht
-- Anmeldung an DB nicht möglich
- |
-| **Problemlösung** |
-- Startscript unter /etc/apache/sites-available/meine-coole-website.conf überarbeitet
-- DB-User nochmals angelegt
- |
-| **Reflexion** | Während der Installation besser auf die interaktiven Ausgaben achten |
-| **Wissensbeschaffung** | [www.wie-bringe-ich-apache-zum-laufen.org](http://www.wie-bringe-ich-apache-zum-laufen.org/) |
-| **Beanspruchte Hilfe** | Keine |
-| **Zeitplan eingehalten** | Ja |
-
-| **TAG 2** |
-| --- |
-| **Datum** | Fr, 02.01.1970 |
-| --- | --- |
-| **Arbeitszeit** | 09:00-17:00 |
-| **Ausgeführte Aufgaben** |
-- Server installiert
-- Apache aufgesetzt
-- Shop migriert
- |
-| **Aufgetretene Probleme** |
-- Apache startet nicht
-- Anmeldung an DB nicht möglich
- |
-| **Problemlösung** |
-- Startscript unter /etc/apache/sites-enabled/meine-coole-website.conf überarbeitet
-- DB-User nochmals angelegt
- |
-| **Reflexion** | Während der Installation besser auf die interaktiven Ausgaben achten |
-| **Wissensbeschaffung** | [www.wie-bringe-ich-apache-zum-laufen.org](http://www.wie-bringe-ich-apache-zum-laufen.org/) |
-| **Beanspruchte Hilfe** | Keine |
-| **Zeitplan eingehalten** | Ja |
 
 _Teil 2 – Projekt_
 
