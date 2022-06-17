@@ -245,21 +245,16 @@ Sicherheit, da die Mitarbeiter nicht jedes Mal Passwörter eingeben
 müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 
 ## Projektumfeld: Netzplan der Rafisa
-
-  ---------------------------------------------------------------------------------------------
-  **FQDN**                        **IP**                **Betriebssystem**   **Dienste**
-  ------------------------------- --------------------- -------------------- ------------------
-  **Gerät**                                                                  
-
-  proxmox.1.tisch.org             172.16.56.21          Proxmox VE           Virtualisierung
-
-  pw-mgr.password.rafisa.intern   172.16.56.verfügbar   Server-OS TBD        Passwort-Manager
-
-  PC-ZH-Manjaro                   192.168.77.DHCP       Manjaro Rolling      Arbeits-PC
-
-  Serjoscha-Nitro-AN515-44        DHCP                  Kubuntu 22.04        Laptop mit
-                                                                             Win11-Schul-VM
-  ---------------------------------------------------------------------------------------------
+| **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
+| --- | --- | --- | --- |
+| **Gerät** |
+ |
+ |
+ |
+| proxmox.1.tisch.org | 172.16.56.21 | Proxmox VE | Virtualisierung |
+| pw-mgr.password.rafisa.intern | 172.16.56.verfügbar | Server-OS TBD | Passwort-Manager |
+| PC-ZH-Manjaro | 192.168.77.DHCP | Manjaro Rolling | Arbeits-PC |
+| Serjoscha-Nitro-AN515-44 | DHCP | Kubuntu 22.04 | Laptop mit Win11-Schul-VM |
 
 # Planen
 
