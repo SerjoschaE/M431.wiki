@@ -111,9 +111,7 @@ Auswerten: Hier wird schliesslich dokumentiert, was alles kontrolliert und angep
 
 ## Sicherung der Resultate
 
-Die Dokumentation wird in OneDrive abgelegt und automatisch in die Cloud
-synchronisiert. Der Auftraggeber erhält eine Freigabe auf die
-Dokumentation.
+Die Dokumentation sowie die wichtigsten Konfig-Files werden in Git versioniert.
 
 # Zeitplan (A3)
 
@@ -123,86 +121,7 @@ Arbeitspaketen verfeinert).\
 Hier kann man den zur Verfügung gestellten Excel-Zeitplan am Schluss als
 OLE-Objekt einfügen.
 
-# Arbeitsprotokoll (B2) (A2)
 
-Arbeitsprotokoll (Journal) (3 bis max. 10 Seiten) Tägliche (mit Datum)
-Notizen zu den ausgeführten Arbeiten. Erreichte Ziele. Aufgetretene
-Probleme. FArbeit_2018.pdf 7 / 11 Erfolgreiche oder erfolglose Tests.
-Beanspruchte Hilfestellung (Wer, was). Nacht- und Wochenendarbeit,
-Vergleich mit Zeitplan, \... Keine Minuten-Abrechnung!\
-UNBEDINGT MIT ZEITPLAN VERGLEICHEN -\> ÜBEREINSTIMMUNG!!!!
-
-+----------------------------+-----------------------------------------+
-| **TAG 1**                  |                                         |
-+============================+=========================================+
-| **Datum**                  | Do, 01.01.1970                          |
-+----------------------------+-----------------------------------------+
-| **Arbeitszeit**            | 09:00-17:00                             |
-+----------------------------+-----------------------------------------+
-| **Ausgeführte Aufgaben**   | -                                       |
-|                            | -                                       |
-|                            | -                                       |
-+----------------------------+-----------------------------------------+
-| Server installiertApache   | -                                       |
-| aufgesetztShop             | -                                       |
-| migriert**Aufgetretene     |                                         |
-| Probleme**                 |                                         |
-+----------------------------+-----------------------------------------+
-| Apache startet             | -                                       |
-| nichtAnmeldung an DB nicht | -                                       |
-| möglich**Problemlösung**   |                                         |
-+----------------------------+-----------------------------------------+
-| Startscript unter          | Während der Installation besser auf die |
-| /etc/apache/sites-availabl | interaktiven Ausgaben achten            |
-| e/meine-coole-website.conf |                                         |
-| überarbeitetDB-User        |                                         |
-| nochmals                   |                                         |
-| angelegt**Reflexion**      |                                         |
-+----------------------------+-----------------------------------------+
-| **Wissensbeschaffung**     | [www.wie-brin                           |
-|                            | ge-ich-apache-zum-laufen.org](http://ww |
-|                            | w.wie-bringe-ich-apache-zum-laufen.org) |
-+----------------------------+-----------------------------------------+
-| **Beanspruchte Hilfe**     | Keine                                   |
-+----------------------------+-----------------------------------------+
-| **Zeitplan eingehalten**   | Ja                                      |
-+----------------------------+-----------------------------------------+
-
-+----------------------------+-----------------------------------------+
-| **TAG 2**                  |                                         |
-+============================+=========================================+
-| **Datum**                  | Fr, 02.01.1970                          |
-+----------------------------+-----------------------------------------+
-| **Arbeitszeit**            | 09:00-17:00                             |
-+----------------------------+-----------------------------------------+
-| **Ausgeführte Aufgaben**   | -                                       |
-|                            | -                                       |
-|                            | -                                       |
-+----------------------------+-----------------------------------------+
-| Server installiertApache   | -                                       |
-| aufgesetztShop             | -                                       |
-| migriert**Aufgetretene     |                                         |
-| Probleme**                 |                                         |
-+----------------------------+-----------------------------------------+
-| Apache startet             | -                                       |
-| nichtAnmeldung an DB nicht | -                                       |
-| möglich**Problemlösung**   |                                         |
-+----------------------------+-----------------------------------------+
-| Startscript unter          | Während der Installation besser auf die |
-| /etc/apache/sites-enable   | interaktiven Ausgaben achten            |
-| d/meine-coole-website.conf |                                         |
-| überarbeitetDB-User        |                                         |
-| nochmals                   |                                         |
-| angelegt**Reflexion**      |                                         |
-+----------------------------+-----------------------------------------+
-| **Wissensbeschaffung**     | [www.wie-brin                           |
-|                            | ge-ich-apache-zum-laufen.org](http://ww |
-|                            | w.wie-bringe-ich-apache-zum-laufen.org) |
-+----------------------------+-----------------------------------------+
-| **Beanspruchte Hilfe**     | Keine                                   |
-+----------------------------+-----------------------------------------+
-| **Zeitplan eingehalten**   | Ja                                      |
-+----------------------------+-----------------------------------------+
 
 Teil 2 -- Projekt
 
