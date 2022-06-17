@@ -1,5 +1,7 @@
 # Realisierung eines teamfähigen Passwort-Managers
 
+![Titelbild](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Titelbild.jpg)
+
 16.5.2022 - 4.7.2022
 
 Lehrperson: Marcello Calisto
