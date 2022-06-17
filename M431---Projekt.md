@@ -134,45 +134,12 @@ geleisteten Arbeit. Die Kurzfassung enthält nur Text und keine Grafik.
 
 ## Erfassung der zur Verfügung stehenden Hardware
 
-+-------+-------+-------+-------+-------+--------+--------+--------+
-| Gerät | M     | C     | RAM   | Disk  | NIC    | OS     | GPU    |
-|       | odell | PU(s) |       |       |        |        |        |
-+=======+=======+=======+=======+=======+========+========+========+
-| Prox  | HP    | Xeon  | 144GB | 1.8TB | 4x     | P      | Matrox |
-| mox-S | Pro   | E5    | 24-Ch | SAS   | Br     | roxmox | MGA    |
-| erver | Liant | -2643 | annel | HW    | oadcom | V      | G200EH |
-|       | D     |       | DDR3  | -RAID | B      | irtual |        |
-|       | L380p | 2     |       |       | CM5719 | Envir  |        |
-|       | Gen8  | So    | ECC   |       | GbE    | onment |        |
-|       |       | ckets |       |       |        |        |        |
-|       |       | à 4   |       |       |        |        |        |
-|       |       | Cores |       |       |        |        |        |
-+-------+-------+-------+-------+-------+--------+--------+--------+
-| PC im | ASUS  | I7    | 16GB  | 1TB   | 1x     | M      | Intel  |
-| Be    | M32   | -7700 | 2-Ch  | SATA  | R      | anjaro | HD 630 |
-| trieb | CD4-K |       | annel | s     | ealtek | -Gnome | iGPU   |
-|       |       | 4     | DDR4  | ingle | GbE    |        |        |
-|       |       | cores |       | disk  |        |        |        |
-+-------+-------+-------+-------+-------+--------+--------+--------+
-| L     | Acer  | Ryzen | 32GB  | 2TB   | 1x     | Ku     | Nvidia |
-| aptop | Nitro | 7     | 2-Ch  | NVMe  | Killer | buntu, | RTX    |
-| für   | 5     | 5800h | annel | Linu  | E2600  | das    | 3060   |
-| die   | An5   |       | DDR4  | x-Sof |        | ist    |        |
-| S     | 17-41 | 8     | -3200 | tware | 10GbE  | aber   | 6GB    |
-| chule |       | cores | CL22- | -Raid | mit    | krü    | dGPU   |
-| ByoD  |       |       | 22-22 |       | Linux, | pplig, |        |
-|       |       |       | XMP   |       | W      | weil   | Vega 8 |
-|       |       |       |       |       | indows | auf    | iGPU   |
-|       |       |       |       |       | nur    | Debian |        |
-|       |       |       |       |       | 2.5GbE | basi   |        |
-|       |       |       |       |       | wegen  | erend, |        |
-|       |       |       |       |       | Li     | darum  |        |
-|       |       |       |       |       | zenzen | bald   |        |
-|       |       |       |       |       |        | M      |        |
-|       |       |       |       |       |        | anjaro |        |
-|       |       |       |       |       |        | -Gnome |        |
-+-------+-------+-------+-------+-------+--------+--------+--------+
-
+| Gerät | Modell | CPU(s) | RAM | Disk | NIC | OS | GPU |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Proxmox-Server | HP ProLiant DL380p Gen8 | Xeon E5-26432 Sockets à 4 Cores | 144GB 24-Channel DDR3ECC | 1.8TB SAS HW-RAID | 4x Broadcom BCM5719 GbE | Proxmox Virtual Environment | Matrox MGA G200EH |
+| PC im Betrieb | ASUS M32CD4-K | I7-77004 cores | 16GB 2-Channel DDR4 | 1TB SATA single disk | 1x Realtek GbE | Manjaro-Gnome | Intel HD 630 iGPU |
+| Laptop für die Schule ByoD | Acer Nitro 5 An517-41 | Ryzen 7 5800h8 cores | 32GB 2-Channel DDR4-3200 CL22-22-22 XMP | 2TB NVMe Linux-Software-Raid | 1x Killer E260010GbE mit Linux, Windows nur 2.5GbE wegen Lizenzen | Kubuntu, das ist aber krüpplig, weil auf Debian basierend, darum bald Manjaro-Gnome | Nvidia RTX 30606GB dGPU
+Vega 8 iGPU |
 ## Erfassung der zur Verfügung gestellten Services
 
 ### Die Virtualisierungsumgebung Proxmox VE
