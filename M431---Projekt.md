@@ -166,8 +166,6 @@ Die Minimal-Anforderungen an die Proxmox-Hardware sind:
 
 #### Was ist Manjaro?
 
-\# ---quiet
-
 Manjaro ist eine benutzerfreundliche Linux-Distribution, die auf dem
 unabhängig entwickelten Arch-Betriebssystem basiert. In der
 Linux-Gemeinschaft ist Arch selbst dafür bekannt, dass es eine
@@ -178,8 +176,6 @@ Benutzer. Daher wird es im Allgemeinen als unerreichbar für diejenigen
 angesehen, die nicht über das nötige technische Know-how (oder die
 nötige Ausdauer) verfügen, um es zu benutzen.
 
-#### Wo wurde Manjaro entwickelt?
-
 Manjaro wurde in Österreich, Frankreich und Deutschland entwickelt und
 bietet alle Vorteile des Arch-Betriebssystems in Kombination mit einem
 Schwerpunkt auf Benutzerfreundlichkeit und Barrierefreiheit. Manjaro
@@ -187,56 +183,7 @@ folgt Archlinux und bietet offiziell nur eine 64-Bit-Version an. Manjaro
 eignet sich sowohl für Neueinsteiger als auch für erfahrene
 Linux-Nutzer. Für Neueinsteiger wird ein benutzerfreundliches
 Installationsprogramm bereitgestellt, und das System selbst ist so
-konzipiert, dass es direkt nach dem Auspacken voll funktionsfähig ist
-und folgende Funktionen bietet:
-
--   
-
-```{=html}
-<!-- -->
-```
--   
--   
-
-#### Vorinstallierte Desktop-UmgebungenVorinstallierte grafische Software-Manager zur einfachen Installation von Software und zur Aktualisierung Ihres Systems undVorinstallierte Codecs zur Wiedergabe von Multimedia-DateienAnpassbarkeit von Manjaro
-
-Für erfahrenere - und abenteuerlustigere - Benutzer bietet Manjaro
-außerdem die Möglichkeit, das System in jeder Hinsicht nach persönlichem
-Geschmack und Vorlieben zu konfigurieren und zu formen. Manjaro
-Architect ist sowohl ein CLI-Installationsprogramm, das neben dem
-grafischen Installationsprogramm zur Verfügung steht, als auch ein
-CLI-basiertes ISO, das die Möglichkeit bietet, alle Manjaro-Varianten zu
-installieren, und für diejenigen, die völlige Freiheit bei der
-Gestaltung ihres Systems wünschen, eine DE-Installation ohne Geschmack,
-die Wahl des Dateisystems und des Bootloaders bietet.
-
-#### Welche Funktionen hat Manjaro?
-
-##### Gemeinsamkeiten zu Arch
-
-Manjaro hat viele der gleichen Eigenschaften wie Arch, darunter:
-
--   
--   
--   
--   
-
-Geschwindigkeit, Leistung und EffizienzZugriff auf die allerneueste und
-innovativste SoftwareEin \"Rolling Release\"-Entwicklungsmodell, das ein
-möglichst aktuelles System bietet, ohne dass neue Versionen installiert
-werden müssen, undZugriff auf das Arch User Repository (AUR).
-
-##### Unterschiede zu Arch
-
-Manjaro verfügt jedoch über einige zusätzliche Funktionen, darunter:
-
--   
--   
--   
--   
--   
-
-### Ein vereinfachter, benutzerfreundlicher InstallationsprozessAutomatische Erkennung der Hardware Ihres Computers (z.B. Grafikkarten)Automatische Installation der notwendigen Software (z.B. Grafiktreiber) für Ihr SystemEigene Software-Repositories, um die Bereitstellung vollständig getesteter und stabiler Softwarepakete zu gewährleisten, undUnterstützung für die einfache Installation und Verwendung mehrerer Kernel.Server-VM für den Passwortmanager
+konzipiert, dass es direkt nach dem Auspacken voll funktionsfähig ist.
 
 ## Was sind teamfähige Passwortmanager?
 
