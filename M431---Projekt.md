@@ -131,7 +131,7 @@ Eine konzeptionelle Zusammenfassung der Arbeit und des erarbeiteten
 Ergebnisses erleichtert dem mit dem Projekt befassten Leser des Berichts
 (Fachvorgesetzte, Experten) den Einstieg für das Verständnis der
 geleisteten Arbeit. Die Kurzfassung enthält nur Text und keine Grafik.
-
+# Informieren
 ## Erfassung der zur Verfügung stehenden Hardware
 
 | Gerät | Modell | CPU(s) | RAM | Disk | NIC | OS | GPU |
