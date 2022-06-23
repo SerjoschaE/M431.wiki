@@ -246,7 +246,6 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 
 ## Projektumfeld: Netzplan der Rafisa
 | **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
-| **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
 | --- | --- | --- | --- |
 | **Gerät** | --- | --- | --- |
 | proxmox.1.tisch.org | 172.16.56.21 | Proxmox VE | Virtualisierung |
@@ -259,9 +258,10 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 ## Planen Proxmox
 
 ## In Frage kommende Passwort-Manager
-Nach einer Webrecherche habe ich die in der folgenden Tabelle aufgeführten Passwort-Manager in ebendieser Verglichen
+Nach einer Webrecherche unter https://wisdomplexus.com/blogs/self-hosted-password-managers/, https://medevel.com/14-web-password-managers/  undhabe ich die in der folgenden Tabelle aufgeführten Passwort-Manager in ebendieser Verglichen
 ### Entscheidungstabelle
 | **Name** | **Open-Source?** | **LDAP-Unterstützung?** | **Free?** | **Kann Self-Hosted sein?** |
+| --- | --- | --- | --- | --- |
 | Bitwarden | Ja | Im Enterprise-Plan ja | Wenn LDAP nötig, Nein | Ja |
 | LessPass | Ja | Nein | Ja | Ja |
 | Passbolt | Ja | Business-Plan aufwärts | Wenn LDAP nötig, Nein | Ja |
@@ -270,7 +270,7 @@ Nach einer Webrecherche habe ich die in der folgenden Tabelle aufgeführten Pass
 | Psono | Ja | Nur EE | EE Nein | Ja |
 | Passwork | Für Source-Code-Audits Ja | Ja | Nein | Ja |
 | RoboForm | Nein | im Business-Plan ja, aber nur AD | Business-Plan Nein | Ja |
-| 
+| Teampass | Ja | Ja | Ja | Ja | 
 
 
 ## Testkonzept
