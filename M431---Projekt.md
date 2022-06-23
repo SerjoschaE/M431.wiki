@@ -245,6 +245,7 @@ Sicherheit, da die Mitarbeiter nicht jedes Mal Passwörter eingeben
 müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 
 ## Projektumfeld: Netzplan der Rafisa
+[[https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Netzplan-L3.jpg|Ist-Plan L3]]
 | **FQDN** | **IP** | **Betriebssystem** | **Dienste** |
 | --- | --- | --- | --- |
 | **Gerät** | --- | --- | --- |
