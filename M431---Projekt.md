@@ -266,7 +266,7 @@ In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten
 |         ---          |            ---             |
 | Disk Bus oder Device | IDE                        |
 |                      | * SATA                     |
-|                      | * VirtIO Block             |
+|                      | * VirtIO (Paravirtualised) |
 |                      | * SCSI                     |
 | Disk Format          | * Raw Disk Image           |
 |                      | * QEMU Image Format        |
@@ -277,6 +277,15 @@ In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten
 |                      | * VirtIO (paravirtualized) |
 |                      | * Realtek RTL8139          |
 |                      | * VMware vmxnet3           |
+
+### Block Device Bus
+
+    IDE: Bietet sehr gute Kompatibilität mit allen Betriebssystemen. Der Datendurchsatz ist für heutige Verhältnisse niedrig, des Weiteren
+    kann IDE nur 4 Geräte ansteuern.
+    SATA: Bietet sehr gute Kompatibilität mit Betriebssystemen. Die Performance ist heutzutage okay, SATA Kann mit 6 Geräten umgehen.
+    VirtIO: Ermöglicht die Einbindung von bis zu 14 Geräten. Abgelöst durch SCSI.
+    SCSI: Nicht ganz so schnell wie das von Proxmox noch nicht als virtueller Bus eingeführte NVMe, jedoch immer noch recht flink, ermöglicht
+    es wie der Vorgänger bis zu 14 Geräte zeitgleich angeschlossen zu haben.
 
 ## In Frage kommende Passwort-Manager
 Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager herausgesucht, die ich nach den Muss-Kriterien aus der Aufgabenstellung in folgender Tabelle vorgefiltert habe:
