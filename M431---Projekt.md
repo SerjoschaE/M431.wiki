@@ -258,8 +258,8 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 ## Planen Proxmox
 
 ## In Frage kommende Passwort-Manager
-Nach einer Webrecherche unter https://wisdomplexus.com/blogs/self-hosted-password-managers/, https://medevel.com/14-web-password-managers/  undhabe ich die in der folgenden Tabelle aufgeführten Passwort-Manager in ebendieser Verglichen
-### Entscheidungstabelle
+Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager herausgesucht, die ich nach den Muss-Kriterien in folgender Tabelle vorgefiltert habe:
+### Vorauswahltabelle
 | **Name** | **Open-Source?** | **LDAP-Unterstützung?** | **Free?** | **Kann Self-Hosted sein?** |
 | --- | --- | --- | --- | --- |
 | Bitwarden | Ja | Im Enterprise-Plan ja | Wenn LDAP nötig, Nein | Ja |
@@ -271,7 +271,12 @@ Nach einer Webrecherche unter https://wisdomplexus.com/blogs/self-hosted-passwor
 | Passwork | Für Source-Code-Audits Ja | Ja | Nein | Ja |
 | RoboForm | Nein | im Business-Plan ja, aber nur AD | Business-Plan Nein | Ja |
 | Teampass | Ja | Ja | Ja | Ja | 
-
+Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahlverfahren drin. Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
+| **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
+| **Gewichtung** | 50% | 50% |
+| sysPass | 7/11 | 1/11 |
+| Passit | 1/11 | 8/11 |
+| Teampass | WIP | WIP |
 
 ## Testkonzept
 
@@ -468,10 +473,12 @@ verbessert werdenFazit und Reflexion
 # Literaturverzeichnis
 
   ----------------------------------------------------------------------------
-  \[1\]   C. Jacob, „c-jakob," 18 07 2008. \[Online\]. Available:
+  [0]   C. Jacob, „c-jakob," 18 07 2008. \[Online\]. Available:
           http://c-jacob.ch/iperka.pdf. \[Zugriff am 10 06 2020\].
   ------- --------------------------------------------------------------------
-
+  [1]   https://wisdomplexus.com/blogs/self-hosted-password-managers/
+  [2]   https://medevel.com/14-web-password-managers/
+  [3]   https://nerdschalk.com/8-best-self-hosted-password-managers/
   ----------------------------------------------------------------------------
 
 Teil 3 -- Anhang
