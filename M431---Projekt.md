@@ -273,7 +273,16 @@ Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager her
 | Passwork | Für Source-Code-Audits Ja | Ja | Nein | Ja |
 | RoboForm | Nein | im Business-Plan ja, aber nur AD | Business-Plan Nein | Ja |
 | Teampass | Ja | Ja | Ja | Ja | 
-Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahlverfahren drin. Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
+
+Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahlverfahren drin, da nur diese drei alle Muss-Kriterien erfüllen. 
+
+## Testkonzept
+
+# Entscheiden
+
+
+## Entscheidung für Passwort-Manager
+Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
 | **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
 | --- | --- | --- |
 | **Gewichtung** | 50% | 50% |
@@ -281,108 +290,8 @@ Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahl
 | Passit | 1/11 | 8/11 |
 | Teampass | WIP | WIP |
 
-## Testkonzept
-
-**Leitfrage:** Wie setzt sich ein Testkonzept zusammen? Welche
-Voraussetzungen müssen erfüllt sein, damit Testergebnisse reproduziert
-werden können?
-
-**Anforderungen:**
-
--   
--   
--   
--   
--   
-
-### Das Testkonzept beschreibt das zu testende System sowie dessen Umgebung.Das Testkonzept beschreibt die relevanten Testfälle inkl. der zu erwartenden Ergebnisse.Das Testkonzept begründet nachvollziehbar, was bewusst nicht getestet wird.Das Testkonzept beschreibt die relevanten Testmittel (Hardware, Netzwerk etc.)Das Testkonzept beschreibt die verwendete(n) Testmethode(n).Zu testendes System und dessen Umgebung
-
-Hier kann der SOLL-Plan der Testumgebung sowie eine Beschreibung von
-Testsystem und Umfeld eingefügt werden.
-
-### Relevante Testfälle und zu erwartende Ergebnisse
-
-Überlegt Euch, was alles für eine vollständige Testung des Systems
-benötigt wird. Stellt Euch konkret vor, wie Ihr Euch an das Testsystem
-setzt und nach und nach Eure Einzeltests ausführt, bis ihr das gesamte
-System getestet habt. Nehmt allenfalls noch weitere Unterteilungen vor
-wie "Test des Webservers", "Test von Backup und Restore" usw. Geht vor,
-wie wenn Ihr ein Drehbuch schreiben würdet.
-
-  -----------------------------------------------------------------------
-  Test-Nr.          Name              Beschreibung      Erwartetes
-                                                        Resultat
-  ----------------- ----------------- ----------------- -----------------
-  Webserver                                             
-
-  #1                Aufrufen einer    Das Webinterface  Im Browser wird
-                    verschlüsselten   des Servers wird  angezeigt, dass
-                    Seite             über https        es sich um eine
-                                      aufgerufen        verschlüsselte
-                                                        Verbindung
-                                                        handelt.
-
-  #2                                                    
-
-  #3                                                    
-
-  Backup und                                            
-  Restore                                               
-
-  #4                                                    
-  -----------------------------------------------------------------------
-
-### Abdeckung der Testfälle -\> Was wird nicht getestet
-
-  --------------------------------------------------------------------------
-  Test-Nr.          Name              Beschreibung      Was wird nicht
-                                                        getestet
-  ----------------- ----------------- ----------------- --------------------
-  #1                Aufrufen einer    Das Webinterface  Es wird nicht auf
-                    verschlüsselten   des Servers wird  Zertifikatsfehler,
-                    Seite             über https        wie sie z.B. durch
-                                      aufgerufen        selbst signierte
-                                                        Zertifikate
-                                                        enstehen, getestet
-
-  --------------------------------------------------------------------------
-
-### Relevante Testmittel (Hardware, Software)
-
-  -------------------------------------------------------------------------
-  Test-Nr.          Name              Beschreibung      Relevante
-                                                        Testmittel
-  ----------------- ----------------- ----------------- -------------------
-  #1                Aufrufen einer    Das Webinterface  PC-ZH-Manjaro
-                    verschlüsselten   des Servers wird  (Manjaro +
-                    Seite             über https        Firefox-Browser),
-                                      aufgerufen        sw-zh-202-01,
-                                                        proxmox, pw-mgr
-
-  -------------------------------------------------------------------------
-
-### Testmethoden
-
-Beschreibung der zum Einsatz kommenden Testmethoden, z.B.
-Komponententest, Integrationstest, Systemtest und Abnahmetest.
-
-  ------------------------------------------------------------------------
-  Test-Nr.          Name              Beschreibung      Testmethode
-  ----------------- ----------------- ----------------- ------------------
-  #1                Aufrufen einer    Das Webinterface  Komponententest,
-                    verschlüsselten   des Servers wird  Blackbox-Test,
-                    Seite             über https        Funktionstest,
-                                      aufgerufen        Sicherheitstest
-
-  ------------------------------------------------------------------------
-
-# Entscheiden
-
 ## Entscheiden Proxmox
 
-## Entscheidung für Passwort-Manager
-
-## Einrichten des Passwort-Managers
 
 ## Soll-Plan der Netzwerk-Umgebung
 
