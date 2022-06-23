@@ -259,7 +259,8 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 ## Planen Proxmox
 
 ## In Frage kommende Passwort-Manager
-Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager herausgesucht, die ich nach den Muss-Kriterien in folgender Tabelle vorgefiltert habe:
+Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager herausgesucht, die ich nach den Muss-Kriterien aus der Aufgabenstellung in folgender Tabelle vorgefiltert habe:
+
 ### Vorauswahltabelle
 | **Name** | **Open-Source?** | **LDAP-Unterstützung?** | **Free?** | **Kann Self-Hosted sein?** |
 | --- | --- | --- | --- | --- |
@@ -274,6 +275,7 @@ Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager her
 | Teampass | Ja | Ja | Ja | Ja | 
 Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahlverfahren drin. Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
 | **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
+| --- | --- | --- |
 | **Gewichtung** | 50% | 50% |
 | sysPass | 7/11 | 1/11 |
 | Passit | 1/11 | 8/11 |
