@@ -256,7 +256,27 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 
 # Planen
 
-## Planen Proxmox
+## Planen VMs auf Proxmox
+
+Bei der Erstellung einer virtuellen Maschine in Proxmox hat man viele Möglichkeiten, bestimmte Hardwareressourcen zuzuweisen. Die Kenntnis dieser Ressourcen ist wichtig, um die richtige Hardware für bessere Kompatibilität und Leistung auszuwählen.
+
+In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten: 
+
+| **Ressourcen**       | **Varianten**              |
+|         ---          |            ---             |
+| Disk Bus oder Device | IDE                        |
+|                      | * SATA                     |
+|                      | * VirtIO Block             |
+|                      | * SCSI                     |
+| Disk Format          | * Raw Disk Image           |
+|                      | * QEMU Image Format        |
+|                      | * VMWare Image Format      |
+| CPU                  | Variabel                   |
+| RAM                  | Variabel                   |
+| Netzwerkadapter      | * Intel E1000              |
+|                      | * VirtIO (paravirtualized) |
+|                      | * Realtek RTL8139          |
+|                      | * VMware vmxnet3           |
 
 ## In Frage kommende Passwort-Manager
 Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager herausgesucht, die ich nach den Muss-Kriterien aus der Aufgabenstellung in folgender Tabelle vorgefiltert habe:
