@@ -374,35 +374,13 @@ verbessert werdenFazit und Reflexion
 
 # Literaturverzeichnis
 
-  ----------------------------------------------------------------------------
   [0]   C. Jacob, „c-jakob," 18 07 2008. \[Online\]. Available:
           http://c-jacob.ch/iperka.pdf. \[Zugriff am 10 06 2020\].
-  ------- --------------------------------------------------------------------
   [1]   https://wisdomplexus.com/blogs/self-hosted-password-managers/
   [2]   https://medevel.com/14-web-password-managers/
   [3]   https://nerdschalk.com/8-best-self-hosted-password-managers/
-  ----------------------------------------------------------------------------
+
 
 Teil 3 -- Anhang
 
 # Glossar
-
-  -----------------------------------------------------------------------
-  **Ultra High Definition  UHD (Ultra High-Definition) bezeichnet eine
-  (UHD)**                  Displayauflösung mit mit 4000 (4K UHD) bis
-                           8000 (8K UHD) horizontalen Bildpunkten.
-                           Technisch gesehen weist eine 4K-Auflösung
-                           allerdings nur 3840 horizontale und 2160
-                           vertikale Bildpunkte auf. Insgesamt verfügt
-                           eine 4K-Auflösung damit über 8.294.400
-                           Bildpunkte oder 8,3 Megapixel.
-  ------------------------ ----------------------------------------------
-  **Wi-Fi Sense            Wi-Fi Sense (WLAN-Optimierung) war eine
-  (WLAN-Optimierung)**     Funktion in Windows 10 zum Teilen der eigenen
-                           WLAN-Verbindung. Aus Sicherheitsgründen wurde
-                           sie entfernt.
-
-                           
-
-                           
-  -----------------------------------------------------------------------
