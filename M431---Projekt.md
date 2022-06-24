@@ -356,46 +356,7 @@ Als Meilensteine dienen mir die einzelnen Phasen von IPERKA.
 
 # Kontrollieren
 
-## Durchführung und Auswertung der Tests (B10)
-
-**Leitfrage:** Zu welchen Ergebnissen und Erkenntnissen führt die
-Testdurchführung?
-
-**Anforderungen:**
-
--   
--   
--   
--   
-
-### Die Testdurchführung basiert auf dem Testkonzept; dies ist entsprechend dokumentiert (inkl. allfälliger Abweichungen davon).Alle Testresultate sind korrekt und übersichtlich dokumentiert.Das Testprotokoll beinhaltet Angaben über den Testzeitpunkt, die Testperson sowie allfällige spezifische Informationen.Es wird ein aussagekräftiges Fazit zum Testergebnis (pro Testfall) gezogen und es werden allfällige notwendige Massnahmen/Empfehlungen beschrieben.Testprotokolle
-
-  -------------------------------------------------------------------------------------------
-  Testfall Nr.                        #1
-  ----------------------------------- -------------------------------------------------------
-  Testperson                          Hans Muster
-
-  Testzeitpunkt                       24.05.2021 10:30
-
-  Beschreibung                        Verschlüsselte Seite kann aufgerufen werden
-
-  Vorgehen                            [https://rio.stiftung.ifa](https://rio.stiftung.ifa/)
-                                      im Firefox aufrufen
-
-  Voraussetzung / Umfeld              Firefox installiert, GPO zur Verteilung des
-                                      Stammzertifikates aktiv
-
-  Erwartetes Resultat                 Neben der URL ist das Symbol für eine verschlüsselte
-                                      Verbindung zu sehen
-
-  OK / nicht OK                       OK
-
-  Aufgetretene Fehler, Bemerkungen,   Beim Aufruf der verschlüsselten Seite erscheint ein
-  Fazit, Empfehlungen                 Zertifikatsfehler. Es wird empfohlen, ein offizielles
-                                      Zertifikat zu verwenden, um diesen Fehler zu vermeiden.
-  -------------------------------------------------------------------------------------------
-
-Tabelle : Test #1:
+## Dürchführung der Tests
 
 # Auswerten 
 
