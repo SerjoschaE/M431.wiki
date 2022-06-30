@@ -270,13 +270,21 @@ Bei der Erstellung einer virtuellen Maschine in Proxmox hat man viele Möglichke
 
 In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten: 
 
-| **Ressourcen**       | **Varianten**                             | **Begründung** |
-|         ---          |                    ---                    |          ---           |
-| Disk Bus oder Device | SCSI                                      | Schnell und kompatibel |
-| Disk Format          | Raw Disk Image                            | Default von PVE        |
-| CPU                  | 2 Cores [kvm64,flags=+aes][cpuunits=3072] | 2 Cores in den Systemanforderungen |
-| RAM                  | 2GB                                       | 1GB Recommended, mehr weil Zukunftssicher | 
-| Netzwerkadapter      |  VirtIO (paravirtualized)                 | Default von proxmox |
+| **Ressourcen**       | **Varianten**              |
+|         ---          |            ---             |
+| Disk Bus oder Device | IDE                        |
+|                      | * SATA                     |
+|                      | * VirtIO (Paravirtualised) |
+|                      | * SCSI                     |
+| Disk Format          | * Raw Disk Image           |
+|                      | * QEMU Image Format        |
+|                      | * VMWare Image Format      |
+| CPU                  | Variabel                   |
+| RAM                  | Variabel                   |
+| Netzwerkadapter      | * Intel E1000              |
+|                      | * VirtIO (paravirtualized) |
+|                      | * Realtek RTL8139          |
+|                      | * VMware vmxnet3           |
 
 ### Block Device Bus
 
@@ -348,7 +356,18 @@ Der Seite https://www.how2shout.com/linux/teampass-password-manager-installation
     - PHP 5.50+
     - non-root sudo user access.
 
-## Soll-Plan der Netzwerk-Umgebung
+Im Kapitel Planen wurde aufgezeigt, für welche Proxmox-Ressourcen Entscheidungen getroffen werden müssen. Der zu erstellenden VM werden gemäss den Anforderungen folgende Ressourcen zugeteilt:
+
+| **Ressourcen**       | **Varianten**                             | **Begründung**                            |
+|         ---          |                    ---                    |          ---                              |
+| Disk Bus oder Device | SCSI                                      | Schnell und kompatibel                    |
+| Disk Format          | Raw Disk Image                            | Default von PVE                           |
+| CPU                  | 2 Cores [kvm64,flags=+aes][cpuunits=3072] | 2 Cores in den Systemanforderungen        |
+| RAM                  | 2GB                                       | 1GB Recommended, mehr weil Zukunftssicher | 
+| Netzwerkadapter      |  VirtIO (paravirtualized)                 | Default von proxmox                       |
+
+Als Betriebssystem wird das Firmeninterne Standardsystem Debian Stable (Version 11 Bullseye) verwendet.
+
 
 ## Meilensteine
 
