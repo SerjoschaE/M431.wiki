@@ -402,6 +402,9 @@ Als Meilensteine dienen mir die einzelnen Phasen von IPERKA.
 Im Proxmox-Interface habe ich mit "Create VM" eine neue VM angelegt, welche mit den im Kapitel "Entscheiden" festgelegten Parametern ausgestattet ist. Als Hostname wurde teampass.stiftung.ifa gewählt.
 ![HW-Summary](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Bildschirmfoto%20vom%202022-06-30%2016-38-08.png)
 
+## Basisinstallation OS
+Als Betriebssystem wurde Debian 11 "Bullseye" aufgesetzt. Ich habe darauf geachtet, nur die notwendigsten Dienste zu installieren. So wurde zum Beispiel auf eine grafische Oberfläche verzichtet.
+![Oberfläche](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Dextop-Env.png)
 ## Aufsetzen des Passwort-Managers
 
 ## Einrichten der Objekte
