@@ -277,28 +277,28 @@ In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten
 |                      | * Realtek RTL8139          |
 |                      | * VMware vmxnet3           |
 
-Harddisk Bus/Device
+**Harddisk Bus/Device**
 
 IDE: Bietet sehr gute Unterstützung durch alle Betriebssysteme. Es ist nicht sehr performant und unterstützt nur 4 Devices\
 SATA Bietet sehr gute Unterstützung durch Betriebssysteme. Ist performant und bietet Unterstützung für 6 Devices\
 VirtIO: Bis zu 14 Devices. Benötigt unter Windows spezielle Guest-Treiber, abgelöst durch SCSI\
 SCSI: Sehr performant, bis 14 Devices. Benötigt unter Windows spezielle Guest-Treiber
 
-Disk Format
+**Disk Format**
 
 Das QEMU-Image-Format ist ein Copy-on-Write-Format, das Snapshots und Thin Provisioning des Festplatten-Images gestattet.\
 Das Raw-Disk-Image ist ein Bit-zu-Bit-Image einer Festplatte. Dieses Format unterstützt kein Thin Provisioning oder keine Snapshots. Es kann abgesehen davon bis zu 10% schneller sein als das QEMU-Image-Format.\
 Das VMware-Image-Format macht nur für den VMWare-Export Sinn.
 
-CPU
+**CPU**
 
 Wie im Ist-Zustand festgehalten, verfügt der physische Server, der auf dem Proxmox VE eingerichtet wird, über 2 Socket à 4 Cores mit je zwei Threads, d.h. über 16 logische CPUs. Um eine bessere Auslastung der Ressourcen zu erhalten, können den VMs mehr CPUs zugeordnet werden, als physisch vorhanden sind. Man nennt das Überbuchen. Man muss aber berücksichtigen, dass auch der Proxmox-Server noch CPU-Ressourcen benötigt.
 
-Memory
+**Memory**
 
 Der Proxmox-Server verfügt über 144GB RAM. Auch hier muss man beachten, dass nicht alles RAM den VMs zugesichert wird, da der Proxmox-Server auch noch Memory braucht.
 
-Netzwerkadapter
+**Netzwerkadapter**
 
 Intel E1000: Es bietet hohe Kompatibilität an. Für den Intel e1000 gibt es Treiber für ziemlich alte und obskure Betriebssysteme.\
 rtl8139: Es ist einfacher zu emulieren als e1000, aber es bedeutet auch, dass das Betriebssystem innerhalb der VM möglicherweise zusätzliche Arbeit leisten muss, um die Bedingungen der Netzwerkkartenemulation zu erfüllen.\
