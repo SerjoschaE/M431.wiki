@@ -311,6 +311,22 @@ Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahl
 
 
 ## Entscheidung für Passwort-Manager
+Nach der Evaluation von Passwortmanagern sind drei übrig geblieben, welche alle Muss-Kriterien erfüllen:
+- sysPass
+- Passit
+- Teampass
+Um eine Entscheidung zwischen diesen dreien zu treffen, habe ich sinnvolle Entscheidungskriterien zusammengetragen:
+- Installation: Wie einfach ist das Produkt zu installieren?
+- Bedienbarkeit: Wie einfach ist das Produkt auf verschiedenen Skill-levels zu bedienen?
+- Dokumentation: Wie gut ist das Produkt dokumentiert?
+- Community: Wie tragfähig ist die Community, welche das Produkt unterhält?
+- Wartbarkeit: Ist das Produkt einfach zu aktualisieren?
+- Funktionalität: Nicht zu viel, nicht zu wenig
+Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich habe jedes Kriterium aufgrund von Recherchen und Tests mit virtualisierten Liveversionen auf einer Skala von 1 bis 11 bewertet.
+| **Entscheidung** |     |      |     |      |     |      |     |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|     |     | **sysPass** |     | **Passit** |     | **Teampass** |     |
+| **Kriterien** | **Gewichtung** | **Bewertung** | **Summe Kriterien** | **Bewertung** | **Summe Kriterien** | **Bewertung** | **Summe Kriterien** |
 Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
 | **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
 | --- | --- | --- |
