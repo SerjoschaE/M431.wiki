@@ -323,6 +323,7 @@ Um eine Entscheidung zwischen diesen dreien zu treffen, habe ich sinnvolle Entsc
 - Wartbarkeit: Ist das Produkt einfach zu aktualisieren?
 - Funktionalität: Nicht zu viel, nicht zu wenig
 Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich habe jedes Kriterium aufgrund von Recherchen und Tests mit virtualisierten Liveversionen auf einer Skala von 1 bis 11 bewertet.
+
 | **Entscheidung** |     |      |     |      |     |      |     |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |     |     | **sysPass** |     | **Passit** |     | **Teampass** |     |
