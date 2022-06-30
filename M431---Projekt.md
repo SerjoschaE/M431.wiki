@@ -275,8 +275,8 @@ In der nachstehenden Tabelle sind Ressourcen-Kategorien mit möglichen Varianten
 | Disk Bus oder Device | SCSI                                      | Schnell und kompatibel |
 | Disk Format          | Raw Disk Image                            | Default von PVE        |
 | CPU                  | 2 Cores [kvm64,flags=+aes][cpuunits=2048] | 2 Cores in den Systemanforderungen |
-| RAM                  | 2GB                                       | 1GB Recommended in den 
-| Netzwerkadapter      |  VirtIO (paravirtualized)                 |
+| RAM                  | 2GB                                       | 1GB Recommended, mehr weil Zukunftssicher | 
+| Netzwerkadapter      |  VirtIO (paravirtualized)                 | Default von proxmox |
 
 ### Block Device Bus
 
