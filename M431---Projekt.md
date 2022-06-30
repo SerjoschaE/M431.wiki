@@ -282,7 +282,7 @@ Harddisk Bus/Device
 IDE: Bietet sehr gute Unterstützung durch alle Betriebssysteme. Es ist nicht sehr performant und unterstützt nur 4 Devices\
 SATA Bietet sehr gute Unterstützung durch Betriebssysteme. Ist performant und bietet Unterstützung für 6 Devices\
 VirtIO: Bis zu 14 Devices. Benötigt unter Windows spezielle Guest-Treiber, abgelöst durch SCSI\
-SCSI: Sehr performant, bis 14 Devices. Benötigt unter Windows spezielle Guest-Treiber\
+SCSI: Sehr performant, bis 14 Devices. Benötigt unter Windows spezielle Guest-Treiber
 
 Disk Format
 
