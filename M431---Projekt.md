@@ -121,19 +121,10 @@ Auswerten: Hier wird schliesslich dokumentiert, was alles kontrolliert und angep
 
 Die Dokumentation sowie die wichtigsten Konfig-Files werden in Git versioniert.
 
-# Zeitplan (A3)
-
-Zeitplan (Planung und Realität, max. 2 Seiten, 2- oder 4-Std-Raster,
-Teilschritte gemäss Aufgabestelleung, wird im Teil «Entscheiden» noch zu
-Arbeitspaketen verfeinert).\
-Hier kann man den zur Verfügung gestellten Excel-Zeitplan am Schluss als
-OLE-Objekt einfügen.
-
-
 
 Teil 2 -- Projekt
 
-# Kurzfassung Projektbericht (B1)
+# Kurzfassung Projektbericht
 
 Eine konzeptionelle Zusammenfassung der Arbeit und des erarbeiteten
 Ergebnisses erleichtert dem mit dem Projekt befassten Leser des Berichts
@@ -313,7 +304,6 @@ Nach einer Webrecherche unter [1], [2] und [3] habe ich neun Passwortmanager her
 
 Nach Auswertung dieser Tabelle sind noch sysPass, Passit und Teampass im Auswahlverfahren drin, da nur diese drei alle Muss-Kriterien erfüllen. 
 
-## Testkonzept
 
 # Entscheiden
 
@@ -348,7 +338,6 @@ Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich ha
 Die Entscheidungsmatrix ergibt, dass Teampass über alle Kriterien hinweg am besten abschneidet, deswegen wird im Folgenden Teampass realisiert.
 
 ## Entscheiden Proxmox
-# Proxmox Ressourcen
 Der Seite https://www.how2shout.com/linux/teampass-password-manager-installation-on-ubuntu-20-04-lts/ sind folgende Systemanforderungen zu entnehmen: 
     - A standard Linux server with a minimum of 512 MB RAM and a dual-core processor will work. However, 1 GB of memory will be needed depending on how many people simultaneously going to access the webserver.
     - Apache Webserver.
@@ -388,8 +377,6 @@ Als Meilensteine dienen mir die einzelnen Phasen von IPERKA.
 
   Auswerten                           04.07.2022
   -----------------------------------------------------------------------
-
-## Arbeitspakete
 
 # Realisieren
 
