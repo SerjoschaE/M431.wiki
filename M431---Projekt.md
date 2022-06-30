@@ -399,10 +399,12 @@ Als Meilensteine dienen mir die einzelnen Phasen von IPERKA.
 # Realisieren
 
 ## Aufsetzen der VM
+Im Proxmox-Interface habe ich mit "Create VM" eine neue VM angelegt, welche mit den im Kapitel "Entscheiden" festgelegten Parametern ausgestattet ist. Als Hostname wurde teampass.stiftung.ifa gewählt.
+![HW-Summary](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Bildschirmfoto%20vom%202022-06-30%2016-38-08.png)
 
 ## Aufsetzen des Passwort-Managers
 
-## Einrichten des Passwort-Managers
+## Einrichten der Objekte
 
 # Kontrollieren
 
