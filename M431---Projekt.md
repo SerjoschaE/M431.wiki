@@ -327,6 +327,13 @@ Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich ha
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |     |     | **sysPass** |     | **Passit** |     | **Teampass** |     |
 | **Kriterien** | **Gewichtung** | **Bewertung** | **Summe Kriterien** | **Bewertung** | **Summe Kriterien** | **Bewertung** | **Summe Kriterien** |
+| Installation | 2 | 8 | 16 | 2 | 4 | 9 | 18 |
+| Bedienbarkeit | 5 |
+| Dokumentation | 4 | 
+| Community | 4 | 1 | 4 | 2 | 8 | 7 | 28 |
+| Wartbarkeit | 4 |
+| Funktionalität 5 |
+
 Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
 | **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
 | --- | --- | --- |
