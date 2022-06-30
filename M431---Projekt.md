@@ -54,6 +54,20 @@ Die Anforderungen an das System sind:
 - Kostenlos
 - Self-hosted
 
+Im Passwortmanager sind folgende Objekte und Berechtigungen einzurichten:
+
+1x Switch + Passwort -> Zugriff für die Gruppe Netadmins
+
+1x Server + Passwort -> Zugriff für die Gruppe Serveradmins
+
+Hans Muster -> Gruppe Netadmins
+
+Eva Muster -> Gruppe Serveradmins
+
+Gruppe Netadmins
+
+Gruppe Serveradmins
+
 # Projektaufbauorganisation
 
 Die Prüfungsexperten bilden zusammen mit dem Fachverantwortlichen der
@@ -315,6 +329,7 @@ Nach der Evaluation von Passwortmanagern sind drei übrig geblieben, welche alle
 - sysPass
 - Passit
 - Teampass
+
 Um eine Entscheidung zwischen diesen dreien zu treffen, habe ich sinnvolle Entscheidungskriterien zusammengetragen:
 - Installation: Wie einfach ist das Produkt zu installieren?
 - Bedienbarkeit: Wie einfach ist das Produkt auf verschiedenen Skill-levels zu bedienen?
@@ -335,14 +350,6 @@ Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich ha
 | Wartbarkeit | 4 | 7 | 28 | 2 | 8 | 9 | 36 |
 | Funktionalität | 5 | 3 | 15 | 6 | 30 | 9 | 45 |
 | **Summe Variante** |     | 92 |     | 83 |     | 183 |     |
-
-Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
-| **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
-| --- | --- | --- |
-| **Gewichtung** | 50% | 50% |
-| sysPass | 7/11 | 1/11 |
-| Passit | 1/11 | 8/11 |
-| Teampass | WIP | WIP |
 
 ## Entscheiden Proxmox
 
