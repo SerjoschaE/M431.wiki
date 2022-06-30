@@ -345,8 +345,16 @@ Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich ha
 | Funktionalität | 5 | 3 | 15 | 6 | 30 | 9 | 45 |
 | **Summe Variante** |     | 92 |     | 83 |     | 183 |     |
 
-## Entscheiden Proxmox
+Die Entscheidungsmatrix ergibt, dass Teampass über alle Kriterien hinweg am besten abschneidet, deswegen wird im Folgenden Teampass realisiert.
 
+## Entscheiden Proxmox
+# Proxmox Ressourcen
+Der Seite https://www.how2shout.com/linux/teampass-password-manager-installation-on-ubuntu-20-04-lts/ sind folgende Systemanforderungen zu entnehmen: 
+    - A standard Linux server with a minimum of 512 MB RAM and a dual-core processor will work. However, 1 GB of memory will be needed depending on how many people simultaneously going to access the webserver.
+    - Apache Webserver.
+    - MySQL 5.1 or higher Database.
+    - PHP 5.50+
+    - non-root sudo user access.
 
 ## Soll-Plan der Netzwerk-Umgebung
 
