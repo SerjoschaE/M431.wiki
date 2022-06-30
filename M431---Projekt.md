@@ -334,6 +334,7 @@ Diese Kriterien habe ich meinem Ausbildner für die Gewichtung vorgelegt. Ich ha
 | Community | 4 | 1 | 4 | 2 | 8 | 7 | 28 |
 | Wartbarkeit | 4 | 7 | 28 | 2 | 8 | 9 | 36 |
 | Funktionalität | 5 | 3 | 15 | 6 | 30 | 9 | 45 |
+| **Summe Variante** |     | 92 |     | 83 |     | 183 |     |
 
 Dann habe ich die Soll-Kriterien auf einer Skala von 1 bis 11 verglichen:
 | **Name** | **Einfachkeit der Installation** | **Einfachkeit des Postinstall-Setups** |
