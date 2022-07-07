@@ -405,6 +405,18 @@ Im Proxmox-Interface habe ich mit "Create VM" eine neue VM angelegt, welche mit 
 ## Basisinstallation OS
 Als Betriebssystem wurde Debian 11 "Bullseye" aufgesetzt. Ich habe darauf geachtet, nur die notwendigsten Dienste zu installieren. So wurde zum Beispiel auf eine grafische Oberfläche verzichtet.
 ![Oberfläche](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Dextop-Env.png)
+Dem System wurde die statische IP 172.16.56.248/24 gegeben. Dazu wurde das Konfigurationsfile /etc/network/interfaces angepasst:
+
+```plaintext
+auto lo
+iface lo inet loopback
+
+allow-hotplug ens18
+iface ens18 inet static
+	address 172.16.56.248/24
+	gateway 172.16.56.1
+```
+
 ## Aufsetzen des Passwort-Managers
 
 ## Einrichten der Objekte
