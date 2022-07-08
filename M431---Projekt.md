@@ -54,13 +54,6 @@ Die Anforderungen an das System sind:
 - Kostenlos
 - Self-hosted
 
-Im Passwortmanager sind folgende Objekte und Berechtigungen einzurichten:
-1x Switch + Passwort -> Zugriff für die Gruppe Netadmins\
-1x Server + Passwort -> Zugriff für die Gruppe Serveradmins\
-Hans Muster -> Gruppe Netadmins\
-Eva Muster -> Gruppe Serveradmins\
-Gruppe Netadmins\
-Gruppe Serveradmins\
 
 # Projektaufbauorganisation
 
