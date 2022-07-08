@@ -462,12 +462,32 @@ Ctrl X
 ```
 ### Installation Teampass
 Zu diesem Zeitpunkt wurde der Installationsprozess von Teampass gestartet, in dem ich im Browser auf http://172.16.56.248/TeamPass ging und von diesem Fenster begrüsst wurde:
-![Begrüssungsfenster](
+![Begrüssungsfenster](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Begr%C3%BCssungsfenster.png)
+Dann habe ich die Schritte auf dem Bildschirm befolgt, jeweils "Start" geklickt und nachdem die Erfüllung der Dependencies (inkl. zeug wie DB-Verbindungsdaten, Admin-PW etc.) bestätigt wurde auf "Next" geklickt. Schlussendlich musste ich noch das install-Verzeichnis mittels mv /var/www/html/TeamPass/install /dev/null löschen.
+
 ## Einrichten der Objekte
+### Einrichten des Ordners
+Nach erfolgreicher Anmeldung als admin habe ich einen neuen Ordner im Elternordner Root erstellt, die erforderliche Passwortstärke auf mittel gesetzt, den damit verbundenen Zugriff für Rollen auf schreiben gesetzt mit Erneuerungsperiode 0 und die Erlaubnis ohne erforderliche Passwortstärke items zu erstellen und modifizieren verweigert.
+
+### Einrichten der Rollen und User
+Dann habe ich die Rolle Manager mit mittleren Anforderungen an die Passwortstärke erstellt.
+Im folgenden Schritt habe ich einen User mit Vornamen linux, Nachnamen user, login linux.user und E-Mail-Addresse linux.user@example.com erstellt. Dieser hat Zugriff auf den vorher erstellten Ordner.
+
+### Speichern der Testcredentials
+In diesem Schritt wurde ein Neuer Satz Credentials mit folgenden Daten erstellt und gespeichert:
+- label
+- passwort
+- beschreibung
+- Ordner
+- URL
+- Speichern!
 
 # Kontrollieren
 
-## Dürchführung der Tests
+## Durchführung der Tests
+
+### Testfall 1
+| 
 
 # Auswerten 
 
