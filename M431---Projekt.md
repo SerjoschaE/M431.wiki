@@ -486,22 +486,53 @@ In diesem Schritt wurde ein Neuer Satz Credentials mit folgenden Daten erstellt 
 
 ## Durchführung der Tests
 
-### Testfall 1
-| 
+### Die VM hat Internetverbindung
+
+| **Testfall Nr.** | **#1** |
+| --- | --- |
+| Beschreibung | Prüfen, ob die VM per Ping erreichbar ist. |
+| Testperson | Serjoscha Evci |
+| Testzeitpunkt | 08.07.2022, 15:36 |
+| Voraussetzung | Die Netzwerkkarte ist richtig konfiguriert |
+| Erwartetes Resultat | Die VM antwortet |
+| OK / nicht OK | OK |
+| Aufgetretene Fehler / Bemerkungen | keine |
+
+### Das Webinterface ist erreichbar
+
+| **Testfall Nr.** | **#2** |
+| --- | --- |
+| Beschreibung | Prüfen, ob das Webinterface aufrufbar ist. |
+| Testperson | Serjoscha Evci |
+| Testzeitpunkt | 08.07.2022, 15:41 |
+| Voraussetzung | Das Web-Frontend von Teampass ist sauber konfiguriert |
+| Erwartetes Resultat | Das Webinterface wird beim Öffnen von http://172.16.56.248/TeamPass/ angezeigt |
+| OK / nicht OK | OK |
+| Aufgetretene Fehler / Bemerkungen | um Zeit zu sparen nur http ohne s |
+
+### admin kann sich einloggen
+
+| **Testfall Nr.** | **#3** |
+| --- | --- |
+| Beschreibung | Prüfen, ob admin sich einloggen kann. |
+| Testperson | Serjoscha Evci |
+| Testzeitpunkt | 08.07.2022, 15:43 |
+| Voraussetzung | Die Authentifizierung im Backend ist richtig konfiguriert |
+| Erwartetes Resultat | Die Startseite von Teampass wird angezeigt |
+| OK / nicht OK | OK |
+| Aufgetretene Fehler / Bemerkungen | Keine |
 
 # Auswerten 
 
 Kriterien und Fragen in dieser Phase
 
--   
--   
--   
--   
--   
-
-Rückblick auf das Projekt, Auswertung der ErfahrungenGedanken über das
-FolgeprojektWelche Probleme wurden gelöstWas war erfolgreichWas muss
-verbessert werdenFazit und Reflexion
+- Rückblick auf das Projekt
+- Auswertung der Erfahrungen
+- Gedanken über das Folgeprojekt
+- Welche Probleme wurden gelöst?
+- Was war erfolgreich?
+- Was muss verbessert werden?
+- Fazit und Reflexion
 
 # Literaturverzeichnis
 
