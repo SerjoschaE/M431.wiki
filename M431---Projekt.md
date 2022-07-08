@@ -135,9 +135,9 @@ geleisteten Arbeit. Die Kurzfassung enthält nur Text und keine Grafik.
 
 | Gerät | Modell | CPU(s) | RAM | Disk | NIC | OS | GPU |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Proxmox-Server | HP ProLiant DL380p Gen8 | Xeon E5-26432 Sockets à 4 Cores | 144GB 24-Channel DDR3ECC | 1.8TB SAS HW-RAID | 4x Broadcom BCM5719 GbE | Proxmox Virtual Environment | Matrox MGA G200EH |
-| PC im Betrieb | ASUS M32CD4-K | I7-77004 cores | 16GB 2-Channel DDR4 | 1TB SATA single disk | 1x Realtek GbE | Manjaro-Gnome | Intel HD 630 iGPU |
-| Laptop für die Schule ByoD | Acer Nitro 5 An517-41 | Ryzen 7 5800h8 cores | 32GB 2-Channel DDR4-3200 CL22-22-22 XMP | 2TB NVMe Linux-Software-Raid | 1x Killer E260010GbE mit Linux, Windows nur 2.5GbE wegen Lizenzen | Kubuntu, das ist aber krüpplig, weil auf Debian basierend, darum bald Manjaro-Gnome | Nvidia RTX 30606GB dGPU
+| Proxmox-Server | HP ProLiant DL380p Gen8 | Xeon E5-2643 2 Sockets à 4c8t | 144GB 24-Channel DDR3 ECC | 1.8TB SAS HW-RAID | 4x Broadcom BCM5719 GbE | Proxmox Virtual Environment | Matrox MGA G200EH |
+| PC im Betrieb | ASUS M32CD4-K | I7-7700 4c8t | 16GB 2-Channel DDR4 | 1TB SATA single disk | 1x Realtek GbE | Manjaro-Gnome | Intel HD 630 iGPU |
+| Laptop für die Schule ByoD | Acer Nitro 5 An517-41 | Ryzen 7 5800h 8c16t | 32GB 2-Channel DDR4-3200 CL22-22-22 XMP | 2TB NVMe Linux-Software-Raid | 1x Killer E2600 10GbE mit Linux, Windows nur 2.5GbE wegen Lizenzen | Kubuntu, das ist aber krüpplig, weil auf Debian basierend, darum bald Manjaro-Gnome | Nvidia RTX 3060 6GB dGPU
 Vega 8 iGPU |
 ## Erfassung der zur Verfügung gestellten Services
 
@@ -249,7 +249,7 @@ müssen, wenn sie verschiedene arbeitsbezogene Anwendungen nutzen wollen.
 | --- | --- | --- | --- |
 | **Gerät** | --- | --- | --- |
 | proxmox.1.tisch.org | 172.16.56.21 | Proxmox VE | Virtualisierung |
-| pw-mgr.password.rafisa.intern | 172.16.56.verfügbar | Server-OS TBD | Passwort-Manager |
+| Update 8.7.22: teampass.stiftung.ifa | 172.16.56.248 | Debian 11 | Passwort-Manager |
 | PC-ZH-Manjaro | 192.168.77.DHCP | Manjaro Rolling | Arbeits-PC |
 | Serjoscha-Nitro-AN515-44 | DHCP | Kubuntu 22.04 | Laptop mit Win11-Schul-VM |
 
@@ -463,7 +463,7 @@ Ctrl X
 ### Installation Teampass
 Zu diesem Zeitpunkt wurde der Installationsprozess von Teampass gestartet, in dem ich im Browser auf http://172.16.56.248/TeamPass ging und von diesem Fenster begrüsst wurde:
 ![Begrüssungsfenster](https://github.com/SerjoschaE/M431/blob/main/Dokumentation/Bilder/Begr%C3%BCssungsfenster.png)
-Dann habe ich die Schritte auf dem Bildschirm befolgt, jeweils "Start" geklickt und nachdem die Erfüllung der Dependencies (inkl. zeug wie DB-Verbindungsdaten, Admin-PW etc.) bestätigt wurde auf "Next" geklickt. Schlussendlich musste ich noch das install-Verzeichnis mittels mv /var/www/html/TeamPass/install /dev/null löschen.
+Dann habe ich die Schritte auf dem Bildschirm befolgt, jeweils "Start" geklickt und nachdem die Erfüllung der Dependencies (inkl. dingen wie DB-Verbindungsdaten, Admin-PW etc.) bestätigt wurde auf "Next" geklickt. Schlussendlich musste ich noch das install-Verzeichnis mittels mv /var/www/html/TeamPass/install /dev/null löschen.
 
 ## Einrichten der Objekte
 ### Einrichten des Ordners
@@ -527,12 +527,26 @@ In diesem Schritt wurde ein Neuer Satz Credentials mit folgenden Daten erstellt 
 Kriterien und Fragen in dieser Phase
 
 - Rückblick auf das Projekt
-- Auswertung der Erfahrungen
-- Gedanken über das Folgeprojekt
-- Welche Probleme wurden gelöst?
-- Was war erfolgreich?
-- Was muss verbessert werden?
-- Fazit und Reflexion
+Das Projekt hat katastrophal angefangen, dann gab es zwischendurch ein Tief, da mir nicht klar war, dass die Dokumentation im GitHub-**Wiki** eingetragen werden muss aber schliesslich habe ich es dann doch noch hingekriegt das Projekt fertigzustellen.\ 
+### Auswertung der Erfahrungen
+Alles in Allem war das Projekt trotz, oder gerade wegen den Schwierigkeiten sehr lehrreich für mich, da ich sehr wichtige Schwächen lokalisieren konnte.\
+
+### Welche Probleme wurden gelöst?
+1. Team hat nicht funktioniert (gelöst durch Spaltung in Einzelarbeit)\
+2. Die Dokumentation war am falschen Ort (GitHub-Markdown gelernt und den damals bestehenden Teil der Doku ins GitHub-Wiki abgeschrieben)\
+3. Realisieren wurde nicht gespeichert, weil der Tab abgestürzt ist (Neu geschrieben)\
+4. Ich hoffe dass Drei Beispiele reichen\
+
+### Was war erfolgreich?
+Den Startschwierigkeiten zum Trotz war es erfolgreich, das Projekt durchzuführen und gerade noch rechtzeitig damit fertig zu werden\
+
+### Was muss verbessert werden?
+1. Der Anfang muss koordinierter ablaufen, das heisst es darf keine so grossen Anfangskonflikte im Team geben.\
+2. Das Lernjournal hätte bedingt durch die Startverzögerung zu viel Zeit gefressen\
+3. Von Anfang an die Dokumentation am korrekten Ort führen\
+
+### Fazit und Reflexion
+Alles in Allem ein Flug mit Turbulenzen, aber ohne auseinandergebrochenes Flugzeug
 
 # Literaturverzeichnis
 
