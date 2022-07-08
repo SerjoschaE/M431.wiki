@@ -419,6 +419,50 @@ iface ens18 inet static
 
 ## Aufsetzen des Passwort-Managers
 
+### Aufsetzen LAMP-Stack
+Da Teampass einen LAMP-Stack braucht, habe ich nach einrichten eines externen Repositories mit folgendem Befehl Apache, mariaDB und PHP 7.4 installiert:
+```plaintext
+sudo apt install apache2 apache2-utils mariadb-server mariadb-client php7.4 libapache2-mod-php7.4 php7.4-mysql php-common php7.4-cli php7.4-common php7.4-json php7.4-opcache php7.4-readline php7.4-bcmath php7.4-curl php7.4-fpm php7.4-gd php7.4-xml php7.4-mbstring -y
+```
+Dann habe ich die Dienste Apache und MariaDB enabled und mit folgenden Befehlen gestartet:
+```plaintext
+sudo systemctl start apache2
+sudo systemctl start mariadb
+```
+
+### Einrichten Datenbank
+In diesem Schritt habe ich die Datenbank und einen Teampass-DB-Admin erstellt. Das ging mit folgenden Befehlen:
+```plaintext
+# mysql -u root -p
+> create database teampass;
+> grant all privileges on teampass.* to teampass_admin@localhost identified by 'Password1';
+> flush privileges;
+> exit;
+### Einrichten Apache
+In diesem Schritt habe ich Apache für Teampass konfiguriert. Dazu habe ich das Installationspaket von Teampass aus seinem GitHub-Repository mit folgenden Befehlen geklont:
+```plaintext
+# cd /var/www/html/
+# git clone https://github.com/nilsteampassnet/TeamPass.git
+```
+Dann wurden Permissions und Ownership angepasst:
+```plaintext
+# chown -R www-data:www-data TeamPass/
+# chmod -R 775 /var/www/html/TeamPass/
+```
+Ich habe auch die Ausführungszeitbegrenzung von PHP in der php.ini-Datei auf 60 erhöht:
+```plaintext
+# nano /etc/php/7.4/apache2/php.ini
+```
+```plaintext
+max_execution_time = 60
+
+:wq!
+Ctrl O
+Ctrl X
+```
+### Installation Teampass
+Zu diesem Zeitpunkt wurde der Installationsprozess von Teampass gestartet, in dem ich im Browser auf http://172.16.56.248/TeamPass ging und von diesem Fenster begrüsst wurde:
+![Begrüssungsfenster](
 ## Einrichten der Objekte
 
 # Kontrollieren
