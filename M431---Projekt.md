@@ -551,8 +551,8 @@ Alles in Allem ein Flug mit Turbulenzen, aber ohne auseinandergebrochenes Flugze
 # Literaturverzeichnis
 
   [0]   C. Jacob, „c-jakob," 18 07 2008. \[Online\]. Available:
-          http://c-jacob.ch/iperka.pdf. \[Zugriff am 10 06 2020\].\
-  [1]   https://wisdomplexus.com/blogs/self-hosted-password-managers/\
-  [2]   https://medevel.com/14-web-password-managers/\
-  [3]   https://nerdschalk.com/8-best-self-hosted-password-managers/\
+          http://c-jacob.ch/iperka.pdf. \[Zugriff am 10 06 2020\]. \
+  [1]   https://wisdomplexus.com/blogs/self-hosted-password-managers/ \
+  [2]   https://medevel.com/14-web-password-managers/ \
+  [3]   https://nerdschalk.com/8-best-self-hosted-password-managers/ \
   [N/A]    https://linuxways.net/ubuntu/how-to-setup-teampass-passwords-manager-on-ubuntu-20-04/
